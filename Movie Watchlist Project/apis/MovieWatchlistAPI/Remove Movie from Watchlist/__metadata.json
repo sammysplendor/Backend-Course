@@ -1,0 +1,10 @@
+{
+  "$schema": "https://assets.requestly.com/local/v1.21.0/metadata.json",
+  "type": "api",
+  "entryType": "http",
+  "id": "3a5064f3-f692-4f68-af28-7fecda9b7bee",
+  "rank": "at",
+  "url": "{{BaseURL}}/watchlist/914a4673-4f37-4138-9222-2e6166989221",
+  "method": "DELETE",
+  "contentType": "none"
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://assets.requestly.com/local/v1.21.0/environment.json",
+  "id": "252ab978-5a89-4e5c-9593-2391b86a7025",
+  "color": null,
+  "variables": {
+    "BaseURL": {
+      "id": "6b0611d5-751c-4665-aa2d-0f69a919031b",
+      "syncValue": "http://localhost:5001",
+      "type": "string",
+      "isEnabled": true,
+      "rank": "hmxdnqirf",
+      "valueSource": {
+        "kind": "inline"
+      },
+      "overrideMeta": null
+    }
+  }
+}

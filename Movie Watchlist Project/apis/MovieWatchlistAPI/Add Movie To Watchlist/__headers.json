@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1798432463553008,
+    "key": "Authorization",
+    "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjM2ZGRkYTNlLTNhOTAtNGNhOC1iNjUxLTBiNGI0ZWY5ZDA5ZSIsImlhdCI6MTc5ODQzMjUxNSwiZXhwIjoxNzk4ODY0NTE1fQ.ETwKLRk_85ekHNGiWQGyka29FpHxuURk5i1Yfd0dRBc",
+    "isEnabled": true,
+    "description": "",
+    "dataType": "string"
+  }
+]
